@@ -30,7 +30,7 @@ MainWindow::MainWindow(QString projectRoot,QWidget* parent):QMainWindow(parent),
     setWindowTitle("GTJM — GUI Terminal & Job Manager");
     resize(1320,820);setMinimumSize(1000,680);
     engines_={new EngineBridge(this),new EngineBridge(this),new EngineBridge(this)};
-    paths_={root_+"/m1_executor/gtjm-exec",root_+"/m2_jobs/gtjm-jobd",root_+"/m3_sched/gtjm-crond"};
+    paths_={root_+"/module1-242751/gtjm-exec",root_+"/module2-242703/gtjm-jobd",root_+"/module3-242694/gtjm-crond"};
     coordinator_=std::make_unique<ShutdownCoordinator>(engines_);
     auto* central=new QWidget;central->setObjectName("mainBackground");
     auto* layout=new QVBoxLayout(central);layout->setContentsMargins(0,0,0,0);layout->setSpacing(0);

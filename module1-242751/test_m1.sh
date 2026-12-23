@@ -2,7 +2,7 @@
 # Owner: Farooq, 242751
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-EXE="$ROOT/m1_executor/gtjm-exec"
+EXE="$ROOT/module1-242751/gtjm-exec"
 if [[ -e /tmp/gtjm || -L /tmp/gtjm ]]; then
     echo "Close every GTJM engine before testing."
     exit 1
